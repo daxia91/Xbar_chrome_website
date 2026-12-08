@@ -41,12 +41,21 @@
 </header>
 
 <main>
+  <!-- MAJOR RELEASE BANNER -->
+  <div class="major-banner" id="major-update">
+    <div class="wrap major-in reveal">
+      <span class="major-tag" data-i18n="major.tag">重大更新 · v3.0.0</span>
+      <p class="major-text" data-i18n="major.text">修复了扩展错误页的四条红色报错，并全面校准中 / 英 / 日 / 韩四语界面。功能一项没少，体验更稳更地道。</p>
+      <a class="major-link" href="#changelog"><span data-i18n="major.link">查看更新详情</span> →</a>
+    </div>
+  </div>
+
   <!-- HERO -->
   <section class="hero" id="top">
     <div class="glow glow-a"></div><div class="glow glow-b"></div>
     <div class="wrap hero-in">
       <div class="hero-copy reveal">
-        <span class="kicker"><i></i><span data-i18n="hero.kicker">CHROME 扩展 · v2.8.2 · 完全免费</span></span>
+        <span class="kicker"><i></i><span data-i18n="hero.kicker">CHROME 扩展 · v3.0.0 · 完全免费</span></span>
         <h1><span data-i18n="hero.h1a">让 X 回到</span><br><em data-i18n="hero.h1b">写作本身</em></h1>
         <p class="lead" data-i18n="hero.lead">看清关注与互关、整理时间线、找到能写的题、一键出图。Xbar 把你本来就能看到的信息，整理成你真正用得上的样子。</p>
         <div class="cta">
@@ -62,7 +71,7 @@
         </div>
       </div>
       <div class="hero-visual reveal">
-        <div class="float-badge"><b>v2.8.2</b><span data-i18n="hero.badge">现已上架 Chrome 商店</span></div>
+        <div class="float-badge"><b>v3.0.0</b><span data-i18n="hero.badge">现已上架 Chrome 商店</span></div>
         <div class="shot-frame">
           <div class="shot-bar"><i></i><i></i><i></i><span>x.com · Xbar</span></div>
           <img src="assets/shot-1.png" data-en-src="assets/shot-1-en.png" alt="Xbar 面板真实截图" loading="eager">
@@ -157,10 +166,10 @@
             <h3 data-i18n="f0.h">谁关注了你，一眼看清</h3>
             <p data-i18n="f0.lead">互关、粉丝、未回关分开摆放，不用再来回对照列表。后台会自动同步，打开面板就能看到结果。</p>
             <ul class="flist">
-              <li data-i18n="f0.1">互关 / 粉丝 / 未回关三类分栏，标签命名无歧义</li>
+              <li data-i18n="f0.1">互关 / 粉丝 / 未回关三类分栏，按粉丝数从高到低；取关由扩展后台直连执行</li>
               <li data-i18n="f0.2">今日关注与粉丝涨跌，基于每天 0 点真实快照；上升红、下降绿、无变化灰</li>
               <li data-i18n="f0.3">新粉丝、最近取关与异常账号记录，按状态归档</li>
-              <li data-i18n="f0.4">悬停头像看资料卡，可直接关注或取关，自动避开面板边缘</li>
+              <li data-i18n="f0.4">悬停头像看完整资料卡：横幅、简介、所在地、加入时间、关注/粉丝数、蓝 V，可直接关注或取关</li>
               <li data-i18n="f0.5">列表搜索筛选、按蓝V过滤、导出 CSV、批量操作</li>
               <li data-i18n="f0.6">蓝V三态：确认蓝V显示蓝色，明确非蓝V显示灰色，信息未知不显示</li>
             </ul>
@@ -223,7 +232,7 @@
               <li data-i18n="f3.1">互动星系图：真实头像径向分布，实线朝外＝我发起，橙色虚线朝内＝对方发起</li>
               <li data-i18n="f3.2">今日称号每天 0 点重置，只评价当天数据</li>
               <li data-i18n="f3.3">发帖体检：AI 特征分与常见风险提示，纯本地规则，不代表 X 的判定</li>
-              <li data-i18n="f3.4">数据校验：用 X 实时关系重新核对互关 / 未回关 / 我未回关，5 分钟内有效</li>
+              <li data-i18n="f3.4">数据校验：实时复核三组关注关系，关掉面板也继续跑，完成后弹窗 + 铃铛双提醒</li>
               <li data-i18n="f3.5">账号估值与隐藏彩蛋：娱乐性展示，不构成交易建议或价格保证</li>
               <li data-i18n="f3.6">通知中心：更新说明和一次性提示可随时回看</li>
               <li data-i18n="f3.7">自动更新：每 6 小时后台检查，空闲时自动生效，更新提醒可一键处理</li>
@@ -294,7 +303,7 @@
   <section class="section" id="gallery">
     <div class="wrap">
       <div class="head reveal">
-        <span class="eyebrow" data-i18n="gallery.eyebrow">v2.8.2 功能图鉴</span>
+        <span class="eyebrow" data-i18n="gallery.eyebrow">v3.0.0 功能图鉴</span>
         <h2 data-i18n="gallery.h2">每一项能力，都看得见</h2>
         <p data-i18n="gallery.lead">下面用界面示意把当前版本的功能逐个摊开。示意图用于说明交互，产品真实截图在紧接着的画廊里。</p>
       </div>
@@ -311,7 +320,7 @@
         <article class="fg reveal"><div class="mini mini-galaxy"><svg viewBox="0 0 200 90" role="img"><circle cx="100" cy="45" r="7" fill="#1d9bf0"/><g fill="#6b7a88"><circle cx="55" cy="25" r="5"/><circle cx="150" cy="28" r="5"/><circle cx="142" cy="68" r="5"/><circle cx="58" cy="70" r="5"/></g><g stroke="#3b82f6" fill="none" stroke-opacity=".7"><path d="M100 45L55 25M100 45L150 28M100 45L142 68"/></g><path d="M100 45L58 70" stroke="#fb923c" stroke-opacity=".85" stroke-dasharray="4 4" fill="none"/></svg></div><h3 data-i18n="g9.h">互动星系图</h3><p data-i18n="g9.d">真实头像径向分布，实线与虚线区分谁先发起互动。</p></article>
         <article class="fg reveal"><div class="mini mini-check"><span data-i18n="g10.a">AI 特征 32</span><span data-i18n="g10.b">无明显风险</span><span data-i18n="g10.c">本地规则</span></div><h3 data-i18n="g10.h">发帖体检</h3><p data-i18n="g10.d">本地检查机器味与常见风险，仅供参考，不代表 X 判定。</p></article>
         <article class="fg reveal"><div class="mini mini-check"><span data-i18n="g11.a">互关 ✓</span><span data-i18n="g11.b">未回关 ✓</span><span data-i18n="g11.c">我未回关 ✓</span></div><h3 data-i18n="g11.h">数据校验</h3><p data-i18n="g11.d2">用 X 实时关系复核三组名单，5 分钟内有效；关注前还会单点复查。</p></article>
-        <article class="fg reveal"><div class="mini mini-bell"><i></i><span data-i18n="g12.a">v2.8.2 更新说明</span><b>NEW</b></div><h3 data-i18n="g12.h">通知中心</h3><p data-i18n="g12.d">更新说明和一次性提示收进铃铛，随时回看。</p></article>
+        <article class="fg reveal"><div class="mini mini-bell"><i></i><span data-i18n="g12.a">v3.0.0 更新说明</span><b>NEW</b></div><h3 data-i18n="g12.h">通知中心</h3><p data-i18n="g12.d">更新说明和一次性提示收进铃铛，随时回看。</p></article>
         <article class="fg reveal"><div class="mini mini-cloud"><span data-i18n="g13.a">恢复码 XBAR-••••</span><span data-i18n="g13.b">AES-GCM 端到端加密</span></div><h3 data-i18n="g13.h">可选云备份</h3><p data-i18n="g13.d">默认关闭；开启需自备 Supabase 并保存恢复码。</p></article>
         <article class="fg reveal"><div class="mini mini-lang"><span>简中</span><span>EN</span><span>日本語</span><span>한국어</span></div><h3 data-i18n="g14.h">四种界面语言</h3><p data-i18n="g14.d">默认跟随浏览器，也可在面板内随时切换。</p></article>
         <article class="fg reveal"><div class="mini mini-fold"><span data-i18n="g15.a">用户异常 · 3</span><span class="fold" data-i18n="g15.b">点标题展开名单</span><span data-i18n="g15.c">恢复后自动移除</span></div><h3 data-i18n="g15.h">用户异常可折叠</h3><p data-i18n="g15.d">默认收起，只显示异常数量；点标题才展开说明和名单。账号恢复后会自动移出异常名单。</p></article>
@@ -373,18 +382,19 @@
       <div class="head reveal">
         <span class="eyebrow" data-i18n="log.eyebrow">更新日志</span>
         <h2 data-i18n="log.h2">最近做了什么</h2>
-        <p data-i18n="log.lead">当前版本 v2.8.2。以下为主线版本的官方更新说明，细节以商店页为准。</p>
+        <p data-i18n="log.lead">当前版本 v3.0.0（重大更新）。以下为官方更新说明，细节以商店页为准。</p>
         <p class="live-pill"><span data-i18n="log.live">仍在持续迭代 · 后续更新会同步到本页</span></p>
       </div>
       <div class="timeline">
-        <article class="log reveal"><span class="ver">v2.8.2</span><div><p data-i18n="log.82a">当前版本。延续 2.8 系列的数据准确与更新体验改进；v2.8.1 / v2.8.2 无单独公告，细节以 Chrome 商店页为准。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.8.0</span><div><p data-i18n="log.80a">新增「校验数据」：用 X 实时关系重新核对互关 / 对方未回关 / 我未回关三组，结果 5 分钟内有效；每次关注或取关前先单点复核，避免误删互关用户。</p><p data-i18n="log.80b">每 6 小时后台检查更新，新版下载后空闲时自动生效；首次同步与列表展示更快，最近操作不会被旧缓存回滚。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.7.2</span><div><p data-i18n="log.72a">关注 / 粉丝数修正：同步结束后经「个人主页 DOM → 页面接口 → 后台直连」三条通道持续重试取精确值；进入自己的主页约 300 毫秒内直接读取计数。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.7.0</span><div><p data-i18n="log.70a">稳定性与体验版本：新装用户正常看到首次引导；云恢复前确认并自动保存本地快照；设置支持搜索、恢复默认与清空本地数据。</p><p data-i18n="log.70b">弹层与悬停卡支持键盘操作；被过滤的帖子一次性说明并可一键撤销；减少重复的粉丝同步，数据加载失败会明确提示并可重试。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.6.8</span><div><p data-i18n="log.68a">新增「星穹礼包」彩蛋：分享 Xbar 且使用满 7 天可解锁 3 套面板皮肤、限定海报模板与专属徽章。</p><p data-i18n="log.68b">评价完全自愿，与礼包解锁无关；默认外观始终不变，皮肤由你手动开启。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.6.3</span><div><p data-i18n="log.63a">新增回复弹窗头像资料卡：悬停显示头像、昵称、@账号、简介、关注数与粉丝数，优先使用本地缓存，缺失时自动补拉。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.5.2</span><div><p data-i18n="log.52a">关注 / 粉丝数改用 X 真实计数，不再由名单人数倒推；每日涨跌基准重建，不再出现假涨跌。</p><p data-i18n="log.52b">同步卡片新增实时进度条：阶段、百分比、已获取人数与预计剩余时间。</p></div></article>
-        <article class="log reveal"><span class="ver">v2.5.0</span><div><p data-i18n="log.50a">稳定性打磨：同类同步通知合并为一条，成功后自动清除；繁体中文浏览器直接使用中文界面；切换 VPN 节点后地区榜跟随当前 IP。</p></div></article>
+        <article class="log major reveal"><span class="ver">v3.0.0 · 重大更新</span><div><p data-i18n="log.300a">修复扩展错误页的四条红色 SyntaxError：依赖库改为可安全重复加载，补注入前先探测页面已有内容，不再整批重跑。</p><p data-i18n="log.300b">四语全面校准：日语 19 处中文原文改为地道日语，中文数字单位从「w」改回「万 / 亿」，日语大数用「億」；面板文档语言与中日韩字体跟随界面语言。功能一项没删。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.9.11</span><div><p data-i18n="log.2911a">名单头像与粉丝数修复：扫描不再用缺字段的接口顶包，旧名单自动重建，三组严格按粉丝数从高到低；悬停显示完整资料卡（横幅、简介、所在地、加入时间、关注/粉丝数、蓝 V）。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.9.10</span><div><p data-i18n="log.2910a">全面回归：校验结果弹窗人数显示为 0 的问题修好；写入失败时的账号探活加了总时间预算，取关失败几秒内明确报错。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.9.9</span><div><p data-i18n="log.299a">修复正常账号被误判「用户异常」且无法取关：只有 X 明确说账号不可用才归档；异常行新增取关 / 恢复正常 / 打开主页三个按钮。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.9.8</span><div><p data-i18n="log.298a">名单真实头像与粉丝数回归：扫描补全字段，打开面板后台自动补齐（15 分钟最多一次），不必重新同步。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.9.7</span><div><p data-i18n="log.297a">取关改由扩展后台直连执行，不再依赖 X 标签页；校验与同步关掉面板后继续跑，完成时弹窗 + 铃铛双提醒。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.8.0</span><div><p data-i18n="log.80a">新增「校验数据」：用 X 实时关系重新核对互关 / 对方未回关 / 我未回关三组，结果 5 分钟内有效；关注或取关前先单点复核，避免误删互关用户。</p><p data-i18n="log.80b">每 6 小时后台检查更新，新版下载后空闲时自动生效；首次同步与列表展示更快。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.7.0</span><div><p data-i18n="log.70a">稳定性与体验版本：设置支持搜索、恢复默认与清空数据；弹层与悬停卡支持键盘操作；被过滤的帖子可一键撤销。</p></div></article>
+        <article class="log reveal"><span class="ver">v2.6.8</span><div><p data-i18n="log.68a">新增「星穹礼包」彩蛋：分享 Xbar 且使用满 7 天可解锁 3 套面板皮肤、限定海报模板与专属徽章；评价完全自愿，与礼包无关。</p></div></article>
         <article class="log reveal"><span class="ver">v2.4.9</span><div><p data-i18n="log.49a">限流自测入口下线：X 已不再允许未登录检测，结果无法核实，因此不再展示不确定的结论。</p></div></article>
       </div>
     </div>
